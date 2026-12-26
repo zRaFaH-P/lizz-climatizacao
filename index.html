@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lizz Climatização</title>
+<meta name="description" content="Venda, instalação, higienização e manutenção de ar-condicionado para casas e empresas em todo o Espírito Santo. Agende sua visita técnica: (27) 99848-1508.">
+<meta property="og:title" content="Lizz Climatização">
+<meta property="og:description" content="Venda, instalação, higienização e manutenção de ar-condicionado em todo o Espírito Santo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#0A6DE0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-60 -88 423 423'%3E%3Crect x='-60' y='-88' width='423' height='423' rx='90' fill='%230A6DE0'/%3E%3Cg id='a'%3E%3Cpath fill='%2373BCEE' d='M96 0H144C140 50 118 90 85 118L35 95C65 75 85 45 96 0Z'/%3E%3Cpath fill='%23fff' d='M0 104Q0 92 12 93C80 100 135 160 147 240Q147 247 138 247H98Q92 247 90 240C78 190 50 165 10 152Q0 149 0 140Z'/%3E%3C/g%3E%3Cg transform='rotate(180 151.5 123.5)'%3E%3Cpath fill='%2373BCEE' d='M96 0H144C140 50 118 90 85 118L35 95C65 75 85 45 96 0Z'/%3E%3Cpath fill='%23fff' d='M0 104Q0 92 12 93C80 100 135 160 147 240Q147 247 138 247H98Q92 247 90 240C78 190 50 165 10 152Q0 149 0 140Z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Kanit:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HVACBusiness","name":"Lizz Climatização","telephone":"+55 27 99848-1508","areaServed":{"@type":"State","name":"Espírito Santo"},"sameAs":["https://www.instagram.com/lizzclimatizacao/"]}
+</script>
+<style>
+/* Ideia: o topo é uma sala com o ar ligado; o visitante segura o controle. Abaixo, listas claras. */
+:root{
+  --azul:#0A6DE0;        /* fundo da logo */
+  --azul-claro:#73BCEE;  /* pontas claras do símbolo */
+  --azul-fundo:#063B80;  /* azul da logo, escurecido */
+  --tinta:#0B2341;
+  --nevoa:#EDF5FC;
+  --branco:#fff;
+  --linha:#C9DEF1;
+  --suave:#48617E;
+  --display:"Kanit","Trebuchet MS",sans-serif;
+  --texto:"Figtree","Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:71px}
+body{margin:0;background:var(--branco);color:var(--tinta);font:400 1.0625rem/1.6 var(--texto);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,dl,dd,fieldset{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--display);font-style:italic;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2rem,4.6vw,3.25rem);font-weight:600;letter-spacing:-.01em}
+.caixa{width:min(1160px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--azul-claro);outline-offset:3px}
+.pular{position:absolute;left:-9999px}
+.pular:focus{left:12px;top:12px;z-index:50;background:#fff;padding:10px 16px}
+
+/* Topo */
+.barra{position:sticky;top:0;z-index:20;background:var(--azul);color:#fff}
+.barra .caixa{display:flex;align-items:center;gap:32px;height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;margin-right:auto}
+.logo svg{height:38px;width:auto;display:block}
+.logo b{display:block;font:italic 700 1.85rem/.86 var(--display);letter-spacing:.01em}
+.logo small{display:block;font:500 .56rem/1 var(--texto);letter-spacing:.2em;text-transform:uppercase;margin-top:6px}
+.menu{display:flex;gap:26px}
+.menu a{text-decoration:none;font-weight:500;font-size:1rem}
+.menu a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+
+.botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border:0;border-radius:10px;font-weight:700;text-decoration:none;cursor:pointer;text-align:center;line-height:1.25;transition:background .15s,color .15s}
+.botao svg{width:21px;height:21px;flex:none}
+.b-branco{background:#fff;color:var(--azul-fundo)}
+.b-branco:hover{background:#D9ECFB}
+.b-azul{background:var(--azul);color:#fff}
+.b-azul:hover{background:var(--azul-fundo)}
+.barra .botao{min-height:44px;padding:8px 18px}
+
+/* Abertura */
+.abertura{position:relative;overflow:hidden;background:var(--azul);color:#fff}
+.abertura .caixa{display:grid;grid-template-columns:1.08fr 1fr;gap:56px;align-items:center;padding-block:56px 80px}
+h1{font-size:clamp(2.7rem,6.3vw,5rem);font-weight:700;letter-spacing:-.018em;line-height:1}
+.abertura .lide{font-size:1.2rem;line-height:1.55;max-width:32em;margin:24px 0 32px}
+.contatos{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center}
+.contatos a:not(.botao){font-weight:600;text-underline-offset:5px}
+.sala{position:relative;min-height:470px;display:flex;flex-direction:column;align-items:center}
+.sala canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.aparelho{position:relative;width:min(450px,100%);height:128px;background:linear-gradient(#fff 55%,#E1EEF9);border-radius:14px 14px 26px 26px;box-shadow:0 14px 34px #063b8059}
+.aparelho::before{content:"";position:absolute;inset:auto 22px 13px;height:17px;border-radius:9px;background:var(--azul-fundo)}
+.aparelho::after{content:"";position:absolute;inset:auto 30px 9px;height:7px;border-radius:4px;background:#C5DCEF}
+.aparelho svg{position:absolute;left:26px;top:26px;height:26px}
+.visor{position:absolute;right:28px;top:20px;font:italic 600 1.6rem/1.2 var(--display);color:var(--azul);font-variant-numeric:tabular-nums}
+.controle{position:relative;margin-top:auto;width:min(330px,100%);background:#fff;color:var(--tinta);border-radius:20px;padding:20px;box-shadow:0 18px 40px #063b8066;text-align:center}
+.controle .linha{display:flex;align-items:center;justify-content:space-between}
+.controle output{font:italic 700 3.9rem/1 var(--display);color:var(--azul);font-variant-numeric:tabular-nums}
+.redondo{width:54px;height:54px;border-radius:50%;border:2px solid var(--linha);background:var(--nevoa);font-size:1.7rem;line-height:1;font-weight:600;color:var(--azul-fundo);cursor:pointer;touch-action:manipulation}
+.redondo:hover:not(:disabled){border-color:var(--azul)}
+.redondo:disabled{opacity:.4;cursor:default}
+.controle p{margin-top:10px;font-size:.98rem;line-height:1.4;color:var(--suave);min-height:2.8em}
+
+section{padding-block:88px}
+.intro{max-width:36em;margin-top:16px;color:var(--suave)}
+
+/* Serviços */
+.servicos{margin-top:44px;border-top:2px solid var(--tinta)}
+.servicos li{display:grid;grid-template-columns:minmax(220px,.8fr) 1.3fr auto;gap:12px 40px;align-items:center;padding:26px 0;border-bottom:1px solid var(--linha)}
+.servicos h3{font-size:1.7rem;font-weight:600;color:var(--azul)}
+.servicos p{max-width:34em}
+.pedir{font-weight:700;color:var(--azul-fundo);text-underline-offset:5px;padding:8px 0;white-space:nowrap}
+.pedir:hover{color:var(--azul)}
+
+/* Calculadora */
+.calc{background:var(--nevoa)}
+.calc .caixa{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.campos{display:grid;gap:26px;margin-top:36px}
+.campo label,.campo legend{display:flex;justify-content:space-between;width:100%;font-weight:600;margin-bottom:10px;padding:0}
+.campo label output{color:var(--azul);font-weight:700;font-variant-numeric:tabular-nums}
+.campo{border:0;min-width:0}
+input[type=range]{width:100%;height:28px;margin:0;accent-color:var(--azul);cursor:pointer}
+.opcoes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opcoes label{position:relative;margin:0;display:block;font-weight:500;cursor:pointer}
+.opcoes input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opcoes span{display:block;padding:13px 16px;border:2px solid var(--linha);border-radius:10px;background:#fff;line-height:1.3}
+.opcoes input:checked+span{border-color:var(--azul);color:var(--azul-fundo);font-weight:700}
+.opcoes input:focus-visible+span{outline:3px solid var(--azul-claro);outline-offset:2px}
+.resultado{background:var(--azul-fundo);color:#fff;border-radius:20px;padding:40px}
+.resultado strong{display:block;font:italic 700 clamp(3.2rem,7vw,5rem)/1 var(--display);font-variant-numeric:tabular-nums;margin:8px 0 2px}
+.resultado .un{font:italic 600 1.4rem/1 var(--display);color:var(--azul-claro)}
+.resultado .nota{margin:20px 0 28px;color:#D5E8F8;font-size:1rem}
+.resultado .botao{width:100%}
+
+/* Sintomas */
+.sintomas{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;border:1px solid var(--linha);border-radius:16px;overflow:hidden;background:var(--linha);gap:1px}
+.sintomas a{display:flex;flex-direction:column;gap:12px;background:#fff;padding:28px 24px;text-decoration:none;transition:background .15s,color .15s}
+.sintomas h3{font-size:1.45rem;font-weight:600;color:var(--azul)}
+.sintomas p{font-size:1rem;line-height:1.5}
+.sintomas i{margin-top:auto;padding-top:8px;font-style:normal;font-weight:700;text-decoration:underline;text-underline-offset:5px}
+.sintomas a:hover{background:var(--azul);color:#fff}
+.sintomas a:hover h3{color:#fff}
+.sintomas a:focus-visible{outline-offset:-4px}
+
+/* Trabalhos */
+.obras{padding-top:0;scroll-margin-top:32px}
+.galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:36px 24px;margin-top:44px}
+.galeria a{display:block;text-decoration:none}
+.galeria img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;background:var(--nevoa);margin-bottom:14px}
+.galeria b{display:block;font-size:1.15rem;line-height:1.3}
+.galeria span{display:block;color:var(--suave);font-size:1rem;line-height:1.4;margin-top:4px}
+.galeria a:hover b{color:var(--azul);text-decoration:underline;text-underline-offset:5px}
+.tambem{margin-top:40px}
+.tambem a{font-weight:700;color:var(--azul-fundo);text-underline-offset:5px}
+
+/* Fecho */
+.fecho{background:var(--azul);color:#fff;padding-block:80px 36px}
+.fecho .grande{display:block;width:fit-content;font:italic 700 clamp(2.5rem,9vw,6.8rem)/1 var(--display);letter-spacing:-.02em;text-decoration:none;margin:22px 0 32px;white-space:nowrap}
+.fecho .grande:hover{color:#D9ECFB}
+.rodape{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;margin-top:72px;padding-top:28px;border-top:1px solid #ffffff59}
+.rodape a:not(.logo){text-underline-offset:5px;font-weight:500}
+.fixo{display:none}
+
+@media (max-width:960px){
+  .menu{display:none}
+  .abertura .caixa,.calc .caixa{grid-template-columns:1fr;gap:44px}
+  .abertura .caixa{padding-block:36px 56px}
+  .sala{min-height:430px}
+  .sintomas{grid-template-columns:1fr 1fr}
+  .servicos li{grid-template-columns:1fr;gap:6px;padding:22px 0}
+  section{padding-block:64px}
+  .obras{padding-top:0}
+}
+@media (max-width:560px){
+  body{padding-bottom:76px}
+  .barra .botao{display:none}
+  .sintomas{grid-template-columns:1fr}
+  .galeria{grid-template-columns:1fr 1fr;gap:28px 14px}
+  .sintomas a{padding:22px 20px}
+  .resultado{padding:28px 22px}
+  .contatos .botao{width:100%}
+  .fixo{display:block;position:fixed;z-index:30;inset:auto 0 0;padding:10px 16px;background:#fff;border-top:1px solid var(--linha)}
+  .fixo .botao{width:100%}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="pular" href="#servicos">Ir para o conteúdo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="meia">
+      <path class="clara" fill="#73BCEE" d="M96 0H144C140 50 118 90 85 118L35 95C65 75 85 45 96 0Z"/>
+      <path fill="currentColor" d="M0 104Q0 92 12 93C80 100 135 160 147 240Q147 247 138 247H98Q92 247 90 240C78 190 50 165 10 152Q0 149 0 140Z"/>
+    </g>
+    <symbol id="simbolo" viewBox="0 0 303 247"><use href="#meia"/><use href="#meia" transform="rotate(180 151.5 123.5)"/></symbol>
+    <symbol id="zap" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.3zM9 8.5c0 3.6 2.9 6.5 6.5 6.5l.7-1.8-2-1-.9.9a5 5 0 0 1-2.4-2.4l.9-.9-1-2z"/></symbol>
+  </defs>
+</svg>
+
+<header class="barra">
+  <div class="caixa">
+    <a class="logo" href="#topo" aria-label="Lizz Climatização, início">
+      <svg viewBox="0 0 303 247" aria-hidden="true"><use href="#simbolo"/></svg>
+      <span><b>LIZZ</b><small>Climatização</small></span>
+    </a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#btus">Calcular BTUs</a>
+      <a href="#sintomas">Manutenção</a>
+      <a href="#trabalhos">Trabalhos</a>
+    </nav>
+    <a class="botao b-branco" data-zap="Olá! Quero agendar uma visita técnica." href="https://wa.me/5527998481508">Agendar visita</a>
+  </div>
+</header>
+
+<main id="topo">
+  <div class="abertura">
+    <div class="caixa">
+      <div>
+        <h1>Deixe o calor do lado de fora.</h1>
+        <p class="lide">A Lizz vende, instala, higieniza e faz a manutenção do seu ar-condicionado, em casa ou na empresa. Atendemos todo o Espírito Santo.</p>
+        <div class="contatos">
+          <a class="botao b-branco" data-zap="Olá! Quero fazer um orçamento." href="https://wa.me/5527998481508"><svg aria-hidden="true"><use href="#zap"/></svg>Pedir orçamento no WhatsApp</a>
+          <a href="tel:+5527998481508">(27) 99848-1508</a>
+        </div>
+      </div>
+      <div class="sala">
+        <canvas id="vento" aria-hidden="true"></canvas>
+        <div class="aparelho" aria-hidden="true">
+          <svg viewBox="0 0 303 247" style="color:#0A6DE0"><use href="#simbolo"/></svg>
+          <span class="visor" id="visor">22°</span>
+        </div>
+        <div class="controle" role="group" aria-label="Controle de temperatura">
+          <div class="linha">
+            <button class="redondo" id="menos" type="button" aria-label="Diminuir temperatura">−</button>
+            <output id="temp" aria-live="polite">22°</output>
+            <button class="redondo" id="mais" type="button" aria-label="Aumentar temperatura">+</button>
+          </div>
+          <p id="dica">Fresco e confortável para o dia todo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="caixa">
+      <h2>O que a Lizz faz</h2>
+      <ul class="servicos">
+        <li><h3>Venda</h3><p>Ajudamos você a escolher o aparelho certo para o ambiente, do split de quarto à cortina de ar para a porta da loja.</p><a class="pedir" data-zap="Olá! Quero comprar um ar-condicionado e preciso de ajuda para escolher." href="https://wa.me/5527998481508">Pedir indicação</a></li>
+        <li><h3>Instalação</h3><p>Split, inverter e multi split, em que uma só unidade externa atende vários ambientes.</p><a class="pedir" data-zap="Olá! Quero um orçamento de instalação de ar-condicionado." href="https://wa.me/5527998481508">Orçar instalação</a></li>
+        <li><h3>Higienização</h3><p>Limpeza do aparelho para tirar a sujeira acumulada e melhorar o ar que você respira.</p><a class="pedir" data-zap="Olá! Quero agendar uma higienização de ar-condicionado." href="https://wa.me/5527998481508">Agendar limpeza</a></li>
+        <li><h3>Manutenção preventiva</h3><p>Revisão periódica para o aparelho seguir funcionando bem e evitar gastos maiores depois. Para residências e empresas.</p><a class="pedir" data-zap="Olá! Quero agendar uma manutenção preventiva." href="https://wa.me/5527998481508">Agendar revisão</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="btus" class="calc">
+    <div class="caixa">
+      <div>
+        <h2>Quantos BTUs o seu ambiente pede?</h2>
+        <p class="intro">Aparelho pequeno demais não dá conta do calor. Grande demais, custa mais do que precisava. Comece por uma estimativa.</p>
+        <form class="campos" id="form" autocomplete="off">
+          <div class="campo"><label for="area">Tamanho do ambiente <output id="o-area" for="area">12 m²</output></label><input id="area" type="range" min="6" max="60" value="12"></div>
+          <div class="campo"><label for="pessoas">Pessoas no ambiente <output id="o-pessoas" for="pessoas">2</output></label><input id="pessoas" type="range" min="1" max="10" value="2"></div>
+          <div class="campo"><label for="eletro">TVs, computadores e outros aparelhos <output id="o-eletro" for="eletro">1</output></label><input id="eletro" type="range" min="0" max="5" value="1"></div>
+          <fieldset class="campo"><legend>Sol no ambiente</legend>
+            <div class="opcoes">
+              <label><input type="radio" name="sol" id="sol-manha" value="600" checked><span>De manhã ou sombra</span></label>
+              <label><input type="radio" name="sol" id="sol-tarde" value="800"><span>À tarde ou o dia todo</span></label>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+      <div class="resultado">
+        <span>Aparelho indicado</span>
+        <div aria-live="polite"><strong id="btu">9.000</strong><span class="un">BTUs</span></div>
+        <p class="nota" id="nota"></p>
+        <a class="botao b-branco" id="enviar" href="https://wa.me/5527998481508"><svg aria-hidden="true"><use href="#zap"/></svg>Pedir orçamento com esses dados</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sintomas">
+    <div class="caixa">
+      <h2>Seu ar está dando sinal?</h2>
+      <p class="intro">Toque no que está acontecendo. A mensagem já vai pronta para o nosso WhatsApp.</p>
+      <div class="sintomas">
+        <a data-zap="Olá! Meu ar-condicionado está pingando. Podem agendar uma visita?" href="https://wa.me/5527998481508"><h3>Está pingando</h3><p>O dreno pode estar entupido ou o aparelho, sujo.</p><i>Quero resolver</i></a>
+        <a data-zap="Olá! Meu ar-condicionado está gelando pouco. Podem agendar uma visita?" href="https://wa.me/5527998481508"><h3>Gela pouco</h3><p>Pode ser filtro sujo, falta de gás ou aparelho pequeno para o espaço.</p><i>Quero resolver</i></a>
+        <a data-zap="Olá! Meu ar-condicionado está com cheiro ruim. Podem agendar uma higienização?" href="https://wa.me/5527998481508"><h3>Cheiro ruim</h3><p>Umidade e sujeira por dentro pedem uma higienização.</p><i>Quero resolver</i></a>
+        <a data-zap="Olá! Faz tempo que meu ar-condicionado não passa por manutenção. Podem agendar uma visita?" href="https://wa.me/5527998481508"><h3>Faz tempo sem revisão</h3><p>Uma boa manutenção previne gastos futuros.</p><i>Quero resolver</i></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="trabalhos" class="obras">
+    <div class="caixa">
+      <h2>Trabalhos entregues</h2>
+      <p class="intro">Toque em uma foto para ver o vídeo do serviço no Instagram.</p>
+      <div class="galeria">
+        <a href="https://www.instagram.com/lizzclimatizacao/reel/DPew-uTkc6r/" target="_blank" rel="noopener"><img src="fotos/agratto.jpg" width="361" height="640" loading="lazy" alt="Unidade externa Agratto com adesivo da Lizz e tubulação de cobre conectada"><b>Agratto Inverter</b><span>Unidade externa instalada, com o selo da Lizz</span></a>
+        <a href="https://www.instagram.com/lizzclimatizacao/reel/DC0EP6TMrj4/" target="_blank" rel="noopener"><img src="fotos/loja.jpg" width="361" height="640" loading="lazy" alt="Duas cortinas de ar instaladas sobre as portas de vidro de uma loja"><b>Climatização de loja</b><span>Aparelho de 18.000 BTUs e cortinas de ar</span></a>
+        <a href="https://www.instagram.com/lizzclimatizacao/reel/DCWqqxXOtYh/" target="_blank" rel="noopener"><img src="fotos/microlins.jpg" width="361" height="640" loading="lazy" alt="Ar-condicionado aberto para limpeza, com bolsa coletora, na Microlins"><b>Microlins, Marataízes</b><span>Manutenção preventiva para empresa</span></a>
+        <a href="https://www.instagram.com/lizzclimatizacao/reel/DQnhoUyDO1i/" target="_blank" rel="noopener"><img src="fotos/lg.jpg" width="361" height="640" loading="lazy" alt="Duas unidades externas LG instaladas em suportes na parede de uma casa"><b>LG Dual Inverter</b><span>Instalação em 127 volts</span></a>
+        <a href="https://www.instagram.com/lizzclimatizacao/reel/DQniA7bDFYt/" target="_blank" rel="noopener"><img src="fotos/midea.jpg" width="361" height="640" loading="lazy" alt="Unidade externa Midea instalada ao lado de um telhado"><b>Springer Midea AiRevolution</b><span>Projeto entregue pela equipe Lizz</span></a>
+        <a href="https://www.instagram.com/lizzclimatizacao/reel/DFsirFTu-gm/" target="_blank" rel="noopener"><img src="fotos/gree.jpg" width="361" height="640" loading="lazy" alt="Caixas de ar-condicionado Gree na entrada de uma casa"><b>Aparelhos Gree</b><span>Separados para instalação</span></a>
+      </div>
+      <p class="tambem">Também instalamos multi split. <a href="https://www.instagram.com/lizzclimatizacao/reel/DBPHr4_yK0R/" target="_blank" rel="noopener">Ver vídeo da instalação</a></p>
+    </div>
+  </section>
+</main>
+
+<footer class="fecho">
+  <div class="caixa">
+    <h2>Agende sua visita técnica</h2>
+    <a class="grande" href="tel:+5527998481508">(27) 99848-1508</a>
+    <a class="botao b-branco" data-zap="Olá! Quero agendar uma visita técnica." href="https://wa.me/5527998481508"><svg aria-hidden="true"><use href="#zap"/></svg>Chamar no WhatsApp</a>
+    <div class="rodape">
+      <a class="logo" href="#topo" aria-label="Voltar ao início"><svg viewBox="0 0 303 247" aria-hidden="true"><use href="#simbolo"/></svg><span><b>LIZZ</b><small>Climatização</small></span></a>
+      <span>Atendimento em todo o Espírito Santo</span>
+      <a href="https://www.instagram.com/lizzclimatizacao/" target="_blank" rel="noopener">@lizzclimatizacao</a>
+    </div>
+  </div>
+</footer>
+
+<div class="fixo"><a class="botao b-azul" data-zap="Olá! Quero fazer um orçamento." href="https://wa.me/5527998481508"><svg aria-hidden="true"><use href="#zap"/></svg>Pedir orçamento no WhatsApp</a></div>
+
+<script>
+const WHATS = '5527998481508'; // número com código do país (55) e DDD (27)
+const $ = id => document.getElementById(id);
+const linkZap = msg => `https://wa.me/${WHATS}?text=${encodeURIComponent(msg)}`;
+document.querySelectorAll('[data-zap]').forEach(a => { a.href = linkZap(a.dataset.zap); a.target = '_blank'; a.rel = 'noopener'; });
+
+/* Controle de temperatura */
+let temp = 22;
+const dicas = [[18, 'Bem gelado. O aparelho trabalha mais e gasta mais energia.'], [22, 'Fresco e confortável para o dia todo.'], [25, 'Boa faixa para dormir bem e economizar energia.'], [30, 'Quase o calor da rua. Hora de baixar um pouco.']];
+function mudar(d) {
+  temp = Math.min(30, Math.max(16, temp + d));
+  $('temp').textContent = $('visor').textContent = temp + '°';
+  $('dica').textContent = dicas.find(x => temp <= x[0])[1];
+  $('menos').disabled = temp === 16;
+  $('mais').disabled = temp === 30;
+  if (parado) desenhar();
+}
+$('menos').onclick = () => mudar(-1);
+$('mais').onclick = () => mudar(1);
+
+/* Vento: quanto mais frio, mais fios de ar e mais rápido */
+const tela = $('vento'), ctx = tela.getContext('2d');
+const parado = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fios = Array.from({ length: 70 }, (_, i) => ({ x: ((i * 37) % 70) / 70, f: ((i * 23) % 70) / 70, v: .7 + ((i * 11) % 10) / 16, c: i % 3 }));
+let L = 0, A = 0, visivel = true, antes = 0;
+function medir() {
+  const r = tela.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2);
+  L = r.width; A = r.height; tela.width = L * d; tela.height = A * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+  desenhar();
+}
+function desenhar() {
+  ctx.clearRect(0, 0, L, A);
+  const forca = (30 - temp) / 14, larg = Math.min(450, L) - 60, x0 = (L - larg) / 2, topo = 122, alt = A - topo;
+  const n = Math.round(14 + forca * 56);
+  ctx.lineCap = 'round';
+  for (let i = 0; i < n; i++) {
+    const p = fios[i], lado = p.x - .5;
+    const ponto = t => [x0 + p.x * larg + lado * 190 * t * t + Math.sin(t * 5 + p.f * 6) * 7 * t, topo + t * alt];
+    ctx.beginPath();
+    for (let k = 0; k <= 8; k++) { const q = ponto(Math.min(1, p.f + k * .022)); k ? ctx.lineTo(...q) : ctx.moveTo(...q); }
+    ctx.globalAlpha = Math.sin(Math.PI * Math.min(1, p.f)) * (.35 + forca * .5);
+    ctx.strokeStyle = p.c ? '#fff' : '#73BCEE';
+    ctx.lineWidth = p.c === 1 ? 1.5 : 2.5;
+    ctx.stroke();
+  }
+  ctx.globalAlpha = 1;
+}
+function quadro(t) {
+  const dt = Math.min(.05, (t - antes) / 1000); antes = t;
+  if (visivel) { const vel = .1 + (30 - temp) / 14 * .42; fios.forEach(p => p.f = (p.f + dt * vel * p.v) % 1); desenhar(); }
+  requestAnimationFrame(quadro);
+}
+new ResizeObserver(medir).observe(tela);
+if (!parado) { new IntersectionObserver(e => visivel = e[0].isIntersecting).observe(tela); requestAnimationFrame(quadro); }
+mudar(0);
+
+/* Calculadora: 600 BTU/m² (800 com sol forte) + 600 por pessoa extra e por eletrônico */
+const tamanhos = [9000, 12000, 18000, 24000, 30000, 36000, 48000, 60000];
+const br = n => n.toLocaleString('pt-BR');
+function calcular() {
+  const area = +$('area').value, pes = +$('pessoas').value, ele = +$('eletro').value;
+  const tarde = $('sol-tarde').checked, carga = area * (tarde ? 800 : 600) + (pes - 1) * 600 + ele * 600;
+  const ap = tamanhos.find(t => t >= carga) || 60000;
+  $('o-area').textContent = area + ' m²'; $('o-pessoas').textContent = pes; $('o-eletro').textContent = ele;
+  $('btu').textContent = br(ap);
+  $('nota').textContent = `Seu ambiente pede cerca de ${br(carga)} BTUs. ` + (ap > 30000 ? 'Nesse porte, pode valer dividir em mais de um aparelho. ' : '') + 'É uma estimativa: a medida certa sai na visita técnica.';
+  $('enviar').href = linkZap(`Olá! Usei a calculadora do site e quero um orçamento.\nAmbiente: ${area} m²\nPessoas: ${pes}\nAparelhos eletrônicos: ${ele}\nSol: ${tarde ? 'à tarde ou o dia todo' : 'de manhã ou sombra'}\nEstimativa: ${br(ap)} BTUs`);
+}
+$('enviar').target = '_blank'; $('enviar').rel = 'noopener';
+$('form').addEventListener('input', calcular);
+$('form').addEventListener('submit', e => e.preventDefault());
+calcular();
+</script>
+</body>
+</html>
